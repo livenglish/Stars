@@ -1,0 +1,95 @@
+<div class="stars-wrapper">
+  <div class="star star1">★</div>
+  <div class="star star2">★</div>
+  <div class="star star3">★</div>
+  <div class="star star4">★</div>
+  <div class="star star5">★</div>
+  <div class="star star6">★</div>
+</div>
+
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    overflow: hidden;
+  }
+
+  .stars-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 220px;
+    background: transparent;
+    pointer-events: none;
+  }
+
+  .star {
+    position: absolute;
+    color: #ffd84d;
+    font-size: 46px;
+    text-shadow:
+      0 0 6px #fff7b0,
+      0 0 12px #ffd84d,
+      0 0 22px #ffb300,
+      0 0 35px #ff8c00;
+    animation: sparkle 1.8s infinite ease-in-out;
+    transform-origin: center;
+  }
+
+  .star1 {
+    top: 12%;
+    left: 10%;
+    font-size: 42px;
+    animation-delay: 0s;
+  }
+
+  .star2 {
+    top: 25%;
+    left: 38%;
+    font-size: 58px;
+    animation-delay: 0.3s;
+  }
+
+  .star3 {
+    top: 10%;
+    left: 72%;
+    font-size: 44px;
+    animation-delay: 0.6s;
+  }
+
+  .star4 {
+    top: 58%;
+    left: 18%;
+    font-size: 54px;
+    animation-delay: 0.9s;
+  }
+
+  .star5 {
+    top: 62%;
+    left: 55%;
+    font-size: 40px;
+    animation-delay: 1.2s;
+  }
+
+  .star6 {
+    top: 45%;
+    left: 82%;
+    font-size: 62px;
+    animation-delay: 1.5s;
+  }
+
+  @keyframes sparkle {
+    0%, 100% {
+      opacity: 0.65;
+      transform: scale(0.9) rotate(0deg);
+      filter: brightness(1);
+    }
+
+    50% {
+      opacity: 1;
+      transform: scale(1.25) rotate(12deg);
+      filter: brightness(1.7);
+    }
+  }
+</style>
